@@ -1,0 +1,20 @@
+{
+  "name": "validate",
+  "version": "0.0.1",
+  "type": "module",
+  "bin": {
+    "validate": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.11",
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}
